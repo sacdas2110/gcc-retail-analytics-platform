@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.log
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Docker / K8s secrets
+*.pem
+secrets/
+
+# Data / reports
+data/raw/
+data/processed/
+reports/*.pdf
+!reports/.gitkeep
+
+# ML artifacts
+models/*.pkl
+models/*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
